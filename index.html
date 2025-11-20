@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Property Management</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-green-50">
+
+    <section class="relative py-20 px-4">
+        <div class="max-w-6xl mx-auto text-center">
+            <div class="mb-12">
+                <h1 class="text-5xl md:text-6xl font-bold text-gray-800 mb-6">
+                    <span class="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+                        Modern Rental
+                    </span>
+                    <br>
+                    <span class="text-gray-800">Property Management</span>
+                </h1>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+                    Streamline your rental property operations with our comprehensive platform.
+                    Manage tenants, automate billing, and track payments all in one place.
+                </p>
+            </div>
+
+            <div id="portals" class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto mb-16">
+
+                <div class="group relative">
+                    <div class="bg-white rounded-2xl shadow-xl border border-gray-100 p-8 transform hover:scale-105 transition-all duration-300 hover:shadow-2xl">
+                        <div class="mb-6">
+                            <div class="w-20 h-20 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <span class="text-3xl text-white">🏢</span>
+                            </div>
+                            <div class="w-16 h-1 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full mx-auto"></div>
+                        </div>
+                        <div class="mb-8">
+                            <h2 class="text-2xl font-bold text-gray-800 mb-4">Admin Portal</h2>
+                            <p class="text-gray-600 mb-6">
+                                Complete property management solution for landlords and property managers.
+                            </p>
+                            <ul class="space-y-2 text-sm text-gray-600 mb-6">
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✅</span> Multi-property management</li>
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✅</span> Automated bill generation</li>
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✅</span> Tenant lifecycle tracking</li>
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✅</span> Payment analytics</li>
+                            </ul>
+                        </div>
+                        <div class="space-y-3">
+                            <button id="adminLoginBtn" class="w-full bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-semibold py-3 px-6 rounded-lg transform hover:scale-105 transition-all shadow-lg">
+                                <span class="flex items-center justify-center"><span class="mr-2">🚀</span> Access Admin Portal</span>
+                            </button>
+                            <button id="adminRegisterBtn" class="w-full border-2 border-blue-600 text-blue-600 hover:bg-blue-50 font-medium py-2 px-4 rounded-lg transition-colors">
+                                Create Admin Account
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group relative">
+                    <div class="bg-white rounded-2xl shadow-xl border border-gray-100 p-8 transform hover:scale-105 transition-all duration-300 hover:shadow-2xl">
+                        <div class="mb-6">
+                            <div class="w-20 h-20 bg-gradient-to-r from-green-500 to-teal-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <span class="text-3xl text-white">👤</span>
+                            </div>
+                            <div class="w-16 h-1 bg-gradient-to-r from-green-500 to-teal-600 rounded-full mx-auto"></div>
+                        </div>
+                        <div class="mb-8">
+                            <h2 class="text-2xl font-bold text-gray-800 mb-4">Tenant Portal</h2>
+                            <p class="text-gray-600 mb-6">
+                                Easy access to bills, payments, and profile management for tenants.
+                            </p>
+                            <ul class="space-y-2 text-sm text-gray-600 mb-6">
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✅</span> View current bills</li>
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✅</span> Payment history tracking</li>
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✅</span> Profile management</li>
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✅</span> Digital receipts</li>
+                            </ul>
+                        </div>
+                        <div class="space-y-3">
+                            <button id="tenantLoginBtn" class="w-full bg-gradient-to-r from-green-600 to-teal-600 hover:from-green-700 hover:to-teal-700 text-white font-semibold py-3 px-6 rounded-lg transform hover:scale-105 transition-all shadow-lg">
+                                <span class="flex items-center justify-center"><span class="mr-2">📱</span> Access Tenant Portal</span>
+                            </button>
+                            <button id="tenantHelpBtn" class="w-full border-2 border-green-600 text-green-600 hover:bg-green-50 font-medium py-2 px-4 rounded-lg transition-colors">
+                                Need Help? Contact Admin
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="py-20 bg-white bg-opacity-60">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Why Choose PropertyHub?</h2>
+                <p class="text-xl text-gray-600">Powerful features designed for modern property management</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center p-6">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">⚡</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Automated Billing</h3>
+                    <p class="text-gray-600">Generate bills automatically with electricity calculations and payment tracking.</p>
+                </div>
+                <div class="text-center p-6">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">📊</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Real-time Analytics</h3>
+                    <p class="text-gray-600">Track occupancy rates, payment collection, and property performance.</p>
+                </div>
+                <div class="text-center p-6">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">🏠</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Multi-Property Support</h3>
+                    <p class="text-gray-600">Manage multiple properties with flexible rate configurations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">🏠 PropertyHub</h3>
+                    <p class="text-gray-400 mb-4">Modern rental property management platform for the digital age.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Features</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#portals" class="hover:text-white">Portal Access</a></li>
+                        <li><a href="#features" class="hover:text-white">Key Features</a></li>
+                        <li><button id="supportBtn" class="hover:text-white">Support</button></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a id="supportEmailLink" href="#" class="hover:text-white">📧 Support</a></li>
+                        <li><a id="helpCenterLink" href="#" target="_blank" class="hover:text-white">❓ Help Center</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 PropertyHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

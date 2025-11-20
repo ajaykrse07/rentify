@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Register</title>
+    <style>
+        body { font-family: sans-serif; display: flex; justify-content: center; padding-top: 50px; }
+        form { display: flex; flex-direction: column; width: 300px; gap: 10px; }
+        input, button { padding: 10px; }
+        button { background-color: blue; color: white; border: none; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <form id="registerForm">
+        <h2>Register Here</h2>
+        <input type="email" id="reg-email" placeholder="Email" required>
+        <input type="password" id="reg-password" placeholder="Password" required>
+        <button type="submit">Register</button>
+        <a href="tenant-login.html">Already have account? Login</a>
+    </form>
+
+    <script>
+        document.getElementById('registerForm').addEventListener('submit', function(e) {
+            e.preventDefault(); // पेज रिफ्रेश रोकें
+
+            // 1. यूजर का इनपुट उठाएं
+            const email = document.getElementById('reg-email').value;
+            const password = document.getElementById('reg-password').value;
+
+            // 2. Local Storage में सेव करें
+            localStorage.setItem('userEmail', email);
+            localStorage.setItem('userPassword', password);
+
+            alert("Registration Successful! Now please Login.");
+            window.location.href = "tenant-login.html"; // लॉगिन पेज पर भेजें
+        });
+    </script>
+</body>
+</html>

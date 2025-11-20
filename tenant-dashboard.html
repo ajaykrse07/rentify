@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tenant Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50 p-4">
+
+    <div class="max-w-4xl mx-auto">
+        <div class="flex justify-between items-center mb-6 bg-white p-4 rounded-lg shadow">
+            <h1 class="text-xl font-bold text-gray-900">🏠 Welcome, Ajay Bihar</h1>
+            <button onclick="window.location.href='index.html'" class="text-red-500 text-sm font-medium hover:underline">Logout</button>
+        </div>
+
+        <div class="bg-white border-l-4 border-green-600 shadow-xl rounded-lg p-4 mb-6">
+            <div class="bg-gradient-to-br from-green-50 to-emerald-100 border-2 border-green-200 rounded-xl p-4 mb-6 text-center shadow-inner">
+                <div class="text-3xl mb-3">🎉</div>
+                <h3 class="text-xl font-bold text-green-800 mb-2">Payment Successfully Received!</h3>
+                <div class="text-green-600 font-medium">Perfect! Full payment received. Account is up to date.</div>
+                
+                <div class="bg-white rounded-lg p-4 border border-green-300 shadow-sm mt-4 text-left max-w-md mx-auto">
+                    <div class="flex justify-between mb-2"><span class="text-gray-700">Total Bill:</span><span class="font-bold">₹17,500</span></div>
+                    <div class="flex justify-between mb-2"><span class="text-gray-700">Amount Paid:</span><span class="font-bold text-green-700">₹17,500</span></div>
+                    <div class="flex justify-between"><span class="text-gray-700">Date:</span><span class="font-bold">Feb 05, 2024</span></div>
+                </div>
+            </div>
+
+            <div class="bg-gradient-to-r from-green-500 to-emerald-600 rounded-lg p-4 text-white text-center mb-4">
+                <h2 class="text-lg font-bold">✅ Invoice for January 2024</h2>
+                <div class="text-sm opacity-90">🏢 Floor: 2nd Floor | 🚪 Room: 201</div>
+            </div>
+
+            <div class="bg-white rounded-lg border border-gray-200 overflow-hidden">
+                <div class="divide-y divide-gray-100">
+                    <div class="px-4 py-3 flex justify-between hover:bg-gray-50"><span>🏠 Rent</span><span class="font-bold">₹15,000</span></div>
+                    <div class="px-4 py-3 flex justify-between hover:bg-gray-50"><span>⚡ Electricity</span><span class="font-bold text-blue-600">₹2,250</span></div>
+                    <div class="px-4 py-3 flex justify-between hover:bg-gray-50"><span>📋 Dues</span><span class="font-bold text-red-500">+ ₹250</span></div>
+                    <div class="bg-green-50 px-4 py-4 flex justify-between border-t-2 border-green-100">
+                        <span class="font-black text-green-900">TOTAL</span>
+                        <span class="font-black text-xl text-green-900">₹17,500</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mb-6">
+            <button id="toggleBillsBtn" class="w-full flex justify-between items-center bg-white border-2 border-gray-200 p-4 rounded-xl shadow-sm hover:bg-gray-50 transition-all">
+                <span class="font-bold text-gray-800">📊 Previous Bills History</span>
+                <span id="arrowIcon">▼</span>
+            </button>
+
+            <div id="previousBillsList" class="hidden mt-4 bg-white rounded-xl shadow-lg border border-gray-200 overflow-hidden">
+                <div class="bg-blue-600 text-white px-4 py-3 font-bold">History Archive</div>
+                
+                <div class="p-4 border-b hover:bg-blue-50 transition">
+                    <div class="flex justify-between mb-2">
+                        <div>
+                            <div class="font-bold text-gray-900">December 2023</div>
+                            <div class="text-xs text-gray-500">Paid on Jan 03</div>
+                        </div>
+                        <span class="px-3 py-1 bg-green-100 text-green-800 rounded-full text-xs font-bold h-fit">✅ PAID</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="font-bold text-lg">₹17,250</span>
+                        <button class="text-xs bg-blue-100 text-blue-700 px-3 py-1 rounded hover:bg-blue-200">Download Receipt</button>
+                    </div>
+                </div>
+
+                <div class="p-4 hover:bg-blue-50 transition">
+                    <div class="flex justify-between mb-2">
+                        <div>
+                            <div class="font-bold text-gray-900">November 2023</div>
+                            <div class="text-xs text-gray-500">Paid on Dec 02</div>
+                        </div>
+                        <span class="px-3 py-1 bg-green-100 text-green-800 rounded-full text-xs font-bold h-fit">✅ PAID</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="font-bold text-lg">₹17,250</span>
+                        <button class="text-xs bg-blue-100 text-blue-700 px-3 py-1 rounded hover:bg-blue-200">Download Receipt</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // JS Logic for Toggling Previous Bills
+        const toggleBtn = document.getElementById('toggleBillsBtn');
+        const billsList = document.getElementById('previousBillsList');
+        const arrowIcon = document.getElementById('arrowIcon');
+        let isVisible = false;
+
+        toggleBtn.addEventListener('click', () => {
+            isVisible = !isVisible;
+            if(isVisible) {
+                billsList.classList.remove('hidden');
+                arrowIcon.innerText = '▲';
+                toggleBtn.classList.add('border-blue-400');
+            } else {
+                billsList.classList.add('hidden');
+                arrowIcon.innerText = '▼';
+                toggleBtn.classList.remove('border-blue-400');
+            }
+        });
+    </script>
+</body>
+</html>

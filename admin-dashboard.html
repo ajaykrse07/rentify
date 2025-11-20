@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-blue-50 to-purple-50">
+
+    <nav class="bg-gray-800 text-white px-6 py-4 flex justify-between items-center">
+        <div class="text-xl font-bold">🏠 PropertyHub Admin</div>
+        <button onclick="window.location.href='index.html'" class="bg-red-600 hover:bg-red-700 px-4 py-2 rounded text-sm">Logout</button>
+    </nav>
+
+    <div class="max-w-6xl mx-auto p-6">
+        <div class="mb-6">
+            <h1 class="text-2xl font-bold text-gray-800 mb-2">🏢 Admin Dashboard</h1>
+            <p class="text-gray-600">Manage properties, tenants, and billing</p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
+            <div class="bg-white rounded-lg shadow-md p-4 border-l-4 border-blue-500 hover:shadow-lg transition-shadow cursor-pointer">
+                <div class="text-sm text-gray-600">Total Properties</div>
+                <div class="text-2xl font-bold text-blue-600">12</div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md p-4 border-l-4 border-green-500 hover:shadow-lg transition-shadow cursor-pointer">
+                <div class="text-sm text-gray-600">Active Tenants</div>
+                <div class="text-2xl font-bold text-green-600">28</div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md p-4 border-l-4 border-yellow-500 hover:shadow-lg transition-shadow cursor-pointer">
+                <div class="text-sm text-gray-600">Pending Bills</div>
+                <div class="text-2xl font-bold text-yellow-600">8</div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md p-4 border-l-4 border-purple-500 hover:shadow-lg transition-shadow cursor-pointer">
+                <div class="text-sm text-gray-600">Monthly Revenue</div>
+                <div class="text-2xl font-bold text-purple-600">₹1.2L</div>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-md border border-gray-200 p-6 mb-6">
+            <h2 class="font-semibold text-gray-800 mb-4">⚡ Quick Actions</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <button onclick="alert('Add Property Feature')" class="bg-blue-500 hover:bg-blue-600 text-white p-3 rounded-lg flex flex-col items-center transition-colors">
+                    <span class="text-2xl mb-2">🏠</span>
+                    <span class="text-sm font-medium">Add Property</span>
+                </button>
+                <button onclick="alert('Add Tenant Feature')" class="bg-green-500 hover:bg-green-600 text-white p-3 rounded-lg flex flex-col items-center transition-colors">
+                    <span class="text-2xl mb-2">👥</span>
+                    <span class="text-sm font-medium">Add Tenant</span>
+                </button>
+                <button onclick="alert('Generate Bills Feature')" class="bg-purple-500 hover:bg-purple-600 text-white p-3 rounded-lg flex flex-col items-center transition-colors">
+                    <span class="text-2xl mb-2">📋</span>
+                    <span class="text-sm font-medium">Generate Bills</span>
+                </button>
+                <button onclick="alert('Update Meters Feature')" class="bg-yellow-500 hover:bg-yellow-600 text-white p-3 rounded-lg flex flex-col items-center transition-colors">
+                    <span class="text-2xl mb-2">⚡</span>
+                    <span class="text-sm font-medium">Update Meters</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-md border border-gray-200 mt-6">
+            <div class="p-4 border-b">
+                <h2 class="font-semibold text-gray-800">🏢 Properties Overview</h2>
+            </div>
+            <div class="p-4 space-y-3">
+                <div class="flex justify-between items-center p-3 bg-gray-50 rounded">
+                    <div class="flex items-center">
+                        <div class="w-3 h-3 bg-green-500 rounded-full mr-3"></div>
+                        <div>
+                            <div class="font-medium">Sunrise Apartments</div>
+                            <div class="text-sm text-gray-600">24 rooms • 22 occupied</div>
+                        </div>
+                    </div>
+                    <div class="text-right font-semibold text-green-600">92%</div>
+                </div>
+                <div class="flex justify-between items-center p-3 bg-gray-50 rounded">
+                    <div class="flex items-center">
+                        <div class="w-3 h-3 bg-yellow-500 rounded-full mr-3"></div>
+                        <div>
+                            <div class="font-medium">Garden View PG</div>
+                            <div class="text-sm text-gray-600">18 rooms • 15 occupied</div>
+                        </div>
+                    </div>
+                    <div class="text-right font-semibold text-yellow-600">83%</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
